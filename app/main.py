@@ -120,6 +120,11 @@ async def submit_form(submission: GoogleFormSubmission):
         if submission.tonase_batubara:
             google_form_data["entry.2072434362"] = (int(submission.tonase_batubara))
 
+        google_form_data["fvv"] = "1"
+        google_form_data["pageHistory"] = "0,1"
+        google_form_data["dlut"] = "1777522223816"
+        google_form_data["fbzx"] = "-1904251912803270842"  # ambil dari inspect
+
         # ===== DEBUG: Print payload =====
         print("\n" + "="*50)
         print("PAYLOAD YANG DIKIRIM KE GOOGLE FORM:")

@@ -22,13 +22,13 @@ class GoogleFormConfig(BaseSettings):
         "id_nama_driver": "entry.666491739",
         
         # Tanggal Batubara
-        "tanggal_batubara": "entry.1793182708",
+        # "tanggal_batubara": "entry.1793182708",
         
-        # Jam Batubara
-        "jam_batubara": "entry.1025273679",
+        # # Jam Batubara
+        # "jam_batubara": "entry.1025273679",
         
-        # Tonase Batubara
-        "tonase_batubara": "entry.2072434362",
+        # # Tonase Batubara
+        # "tonase_batubara": "entry.2072434362",
     }
     
     class Config:
